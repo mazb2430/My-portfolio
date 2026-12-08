@@ -3,6 +3,8 @@ import { useEffect, useRef } from "react";
 import { CopyEmailButton } from "@/components/CopyEmailButton";
 import { startBackground } from "@/components/background";
 import { initPageInteractions } from "@/components/page-interactions";
+import profileAsset from "@/assets/malek-profile.png.asset.json";
+import cvAsset from "@/assets/Malek-Zbadi-CV.pdf.asset.json";
 
 const TITLE = "Malek Zbadi - Product Owner | E-Commerce & Retail Tech";
 const DESCRIPTION =
@@ -44,7 +46,7 @@ function Index() {
 
       <header id="navbar" className="no-print fixed top-0 left-0 right-0 z-50 border-b border-white/5 bg-[#050B18]/70 backdrop-blur-xl transition-all duration-300">
         <nav className="mx-auto max-w-6xl px-6 flex items-center justify-between h-16" aria-label="Main navigation">
-          <a href="#top" className="font-display text-lg font-bold tracking-tight bg-linear-to-r from-cyan-300 to-emerald-300 bg-clip-text text-transparent">Malek Zbadi</a>
+          <a href="#top" className="flex items-center gap-3"><img src={profileAsset.url} alt="Malek Zbadi" width={36} height={36} className="h-9 w-9 shrink-0 rounded-full object-cover ring-2 ring-cyan-400/40" /><span className="font-display text-lg font-bold tracking-tight bg-linear-to-r from-cyan-300 to-emerald-300 bg-clip-text text-transparent">Malek Zbadi</span></a>
           <div className="hidden md:flex items-center gap-8">
             <a href="#expertise" className="nav-link text-sm font-medium text-slate-400 hover:text-cyan-300 transition-colors">Expertise</a>
             <a href="#experience" className="nav-link text-sm font-medium text-slate-400 hover:text-cyan-300 transition-colors">Experience</a>
@@ -89,10 +91,10 @@ function Index() {
                 Product Owner and former Business Analyst with <strong className="font-semibold text-white">9+ years of experience</strong> in e-commerce platforms, digital product development, PIM, and large-scale retail technology, bridging business, UX, and engineering to ship high-quality customer journeys.
               </p>
               <div className="reveal mt-8 flex flex-wrap items-center justify-center gap-4">
-                <button type="button" onClick={() => window.print()} className="inline-flex items-center gap-2 rounded-lg bg-linear-to-r from-cyan-500 to-blue-600 px-6 py-3 text-sm font-semibold text-white shadow-lg shadow-cyan-500/25 transition-all hover:shadow-cyan-500/40 hover:brightness-110 hover:-translate-y-0.5">
+                <a href={cvAsset.url} download="Malek-Zbadi-CV.pdf" className="inline-flex items-center gap-2 rounded-lg bg-linear-to-r from-cyan-500 to-blue-600 px-6 py-3 text-sm font-semibold text-white shadow-lg shadow-cyan-500/25 transition-all hover:shadow-cyan-500/40 hover:brightness-110 hover:-translate-y-0.5">
                   <svg xmlns="http://www.w3.org/2000/svg" className="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2"><path strokeLinecap="round" strokeLinejoin="round" d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M6 10V6a2 2 0 012-2h8a2 2 0 012 2v4M8 14h8"/></svg>
-                  Download Resume
-                </button>
+                  Download CV
+                </a>
                 <a href="https://www.linkedin.com/in/malek-zbadi-ba4602148/" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 rounded-lg border border-white/15 bg-white/5 px-6 py-3 text-sm font-semibold text-slate-100 backdrop-blur transition-all hover:bg-white/10 hover:border-white/25 hover:-translate-y-0.5">
                   <svg xmlns="http://www.w3.org/2000/svg" className="h-4 w-4" fill="currentColor" viewBox="0 0 24 24"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.06 2.06 0 110-4.12 2.06 2.06 0 010 4.12zM7.12 20.45H3.55V9h3.57v11.45z"/></svg>
                   LinkedIn
@@ -330,6 +332,7 @@ function Index() {
             <a href="#expertise" className="text-sm font-medium text-slate-500 hover:text-cyan-300 transition-colors">Expertise</a>
             <a href="#experience" className="text-sm font-medium text-slate-500 hover:text-cyan-300 transition-colors">Experience</a>
             <a href="#projects" className="text-sm font-medium text-slate-500 hover:text-cyan-300 transition-colors">Projects</a>
+            <a href="#about" className="text-sm font-medium text-slate-500 hover:text-cyan-300 transition-colors">About</a>
             <a href="#contact" className="text-sm font-medium text-slate-500 hover:text-cyan-300 transition-colors">Contact</a>
           </div>
         </div>

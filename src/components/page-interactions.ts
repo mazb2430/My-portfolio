@@ -49,6 +49,8 @@ export function initPageInteractions(): () => void {
     for (const section of sections) {
       if (section.getBoundingClientRect().top <= 120) currentId = section.id;
     }
+    const atBottom = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4;
+    if (atBottom && sections.length) currentId = sections[sections.length - 1].id;
     navLinks.forEach((link) => {
       const isActive = link.getAttribute("href") === `#${currentId}`;
       link.classList.toggle("text-cyan-300", isActive);
