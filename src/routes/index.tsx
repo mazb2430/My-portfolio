@@ -3,7 +3,6 @@ import { useEffect, useRef } from "react";
 import { CopyEmailButton } from "@/components/CopyEmailButton";
 import { startBackground } from "@/components/background";
 import { initPageInteractions } from "@/components/page-interactions";
-import cvAsset from "@/assets/Malek-Zbadi-CV.pdf.asset.json";
 
 const TITLE = "Malek Zbadi - Product Owner | E-Commerce & Retail Tech";
 const DESCRIPTION =
@@ -90,7 +89,7 @@ function Index() {
                 Product Owner and former Business Analyst with <strong className="font-semibold text-white">9+ years of experience</strong> in e-commerce platforms, digital product development, PIM, and large-scale retail technology, bridging business, UX, and engineering to ship high-quality customer journeys.
               </p>
               <div className="reveal mt-8 flex flex-wrap items-center justify-center gap-4">
-                <a href={cvAsset.url} download="Malek-Zbadi-CV.pdf" className="inline-flex items-center gap-2 rounded-lg bg-linear-to-r from-cyan-500 to-blue-600 px-6 py-3 text-sm font-semibold text-white shadow-lg shadow-cyan-500/25 transition-all hover:shadow-cyan-500/40 hover:brightness-110 hover:-translate-y-0.5">
+                <a href="/Malek-CV.pdf" download="Malek-Zbadi-CV.pdf" className="inline-flex items-center gap-2 rounded-lg bg-linear-to-r from-cyan-500 to-blue-600 px-6 py-3 text-sm font-semibold text-white shadow-lg shadow-cyan-500/25 transition-all hover:shadow-cyan-500/40 hover:brightness-110 hover:-translate-y-0.5">
                   <svg xmlns="http://www.w3.org/2000/svg" className="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2"><path strokeLinecap="round" strokeLinejoin="round" d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M6 10V6a2 2 0 012-2h8a2 2 0 012 2v4M8 14h8"/></svg>
                   Download CV
                 </a>
