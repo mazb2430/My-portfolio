@@ -3,7 +3,6 @@ import { useEffect, useRef } from "react";
 import { CopyEmailButton } from "@/components/CopyEmailButton";
 import { startBackground } from "@/components/background";
 import { initPageInteractions } from "@/components/page-interactions";
-import profileAsset from "@/assets/malek-profile.png.asset.json";
 import cvAsset from "@/assets/Malek-Zbadi-CV.pdf.asset.json";
 
 const TITLE = "Malek Zbadi - Product Owner | E-Commerce & Retail Tech";
@@ -46,7 +45,7 @@ function Index() {
 
       <header id="navbar" className="no-print fixed top-0 left-0 right-0 z-50 border-b border-white/5 bg-[#050B18]/70 backdrop-blur-xl transition-all duration-300">
         <nav className="mx-auto max-w-6xl px-6 flex items-center justify-between h-16" aria-label="Main navigation">
-          <a href="#top" className="flex items-center gap-3"><img src={profileAsset.url} alt="Malek Zbadi" width={36} height={36} className="h-9 w-9 shrink-0 rounded-full object-cover ring-2 ring-cyan-400/40" /><span className="font-display text-lg font-bold tracking-tight bg-linear-to-r from-cyan-300 to-emerald-300 bg-clip-text text-transparent">Malek Zbadi</span></a>
+          <a href="#top" className="flex items-center gap-3"><img src="/1796678135954.png" alt="Malek Zbadi" width={36} height={36} className="h-9 w-9 shrink-0 rounded-full object-cover ring-2 ring-cyan-400/40" /><span className="font-display text-lg font-bold tracking-tight bg-linear-to-r from-cyan-300 to-emerald-300 bg-clip-text text-transparent">Malek Zbadi</span></a>
           <div className="hidden md:flex items-center gap-8">
             <a href="#expertise" className="nav-link text-sm font-medium text-slate-400 hover:text-cyan-300 transition-colors">Expertise</a>
             <a href="#experience" className="nav-link text-sm font-medium text-slate-400 hover:text-cyan-300 transition-colors">Experience</a>
