@@ -1,0 +1,4 @@
+[
+ {"capability":"site code","source":"bolt index.html + src/*.ts","outcome":"ported to TanStack route","status":"done","next_action":""},
+ {"capability":"contact form + email (edge function, contact_messages table)","source":"supabase","outcome":"dropped at owner request; replaced by copy-email button","status":"done","next_action":""}
+]

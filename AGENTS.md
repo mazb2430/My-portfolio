@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- The portfolio is a single page in src/routes/index.tsx ported from the original Bolt site; its DOM-driven bits (menu, scroll reveal, canvas) live in src/components/page-interactions.ts and background.ts and run from one useEffect. Why: keeps the ported markup faithful.
+- No backend: contact is a copy-to-clipboard button (src/components/CopyEmailButton.tsx) and the email is never rendered as text. Why: owner asked to drop the form/Twilio and keep the address hidden.
